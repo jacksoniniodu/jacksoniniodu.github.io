@@ -1,0 +1,144 @@
+:root {
+  color: #182b28;
+  background: #faf9f4;
+  font:
+    17px/1.55 system-ui,
+    sans-serif;
+}
+body {
+  width: min(1020px, 90%);
+  margin: auto;
+}
+.mast,
+nav,
+.links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+.mast {
+  justify-content: space-between;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #bcc9c2;
+  font-size: 0.92rem;
+}
+.mast span {
+  font-weight: 650;
+}
+a {
+  color: #185543;
+  text-underline-offset: 0.23em;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+a:focus-visible {
+  outline: 3px solid #ab5228;
+  outline-offset: 4px;
+}
+header {
+  padding-bottom: clamp(2rem, 5vw, 4rem);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  line-height: 1.04;
+}
+h1 {
+  margin: clamp(2rem, 5vw, 4rem) 0 1.2rem;
+  font-size: clamp(2.55rem, 10.6vw, 7.4rem);
+  letter-spacing: -0.06em;
+}
+header p,
+#about p {
+  max-width: 62ch;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+}
+h2 {
+  font-size: 1rem;
+  padding-bottom: 0.8rem;
+}
+article,
+#about {
+  border-top: 1px solid #bcc9c2;
+  padding: 2rem 0;
+}
+article {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 2fr 3fr;
+  gap: clamp(1rem, 5vw, 4rem);
+}
+.art {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.65;
+}
+svg {
+  width: 82%;
+}
+.court {
+  background: #ffd2ac;
+  color: #893810;
+}
+.lab {
+  background: #d8e9ec;
+  color: #175974;
+}
+.market {
+  background: #15211d;
+  color: #c5f5a0;
+}
+h3 {
+  font-size: clamp(2rem, 4vw, 2.65rem);
+  letter-spacing: -0.04em;
+}
+article p {
+  margin: 0.8rem 0;
+}
+.stack {
+  font:
+    0.86rem/1.6 ui-monospace,
+    monospace;
+  color: #445953;
+}
+.links {
+  gap: 0.35rem 1.4rem;
+}
+.links a {
+  padding-block: 0.55rem;
+  font-size: 0.95rem;
+}
+.links a:first-child {
+  font-weight: 700;
+  text-decoration-thickness: 2px;
+}
+#about {
+  padding-block: 3rem;
+}
+#about p {
+  margin-bottom: 1rem;
+}
+@media (max-width: 680px) {
+  article {
+    grid-template-columns: 1fr;
+  }
+  .art {
+    aspect-ratio: auto;
+    padding: 1rem;
+  }
+  svg {
+    max-width: 260px;
+  }
+  .mast {
+    gap: 0.5rem;
+  }
+}
